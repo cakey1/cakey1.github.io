@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ibrahim Al-Jawi | Computer Science, Networking and Systems</title>
+  <meta name="description" content="Engineering portfolio of Ibrahim Al-Jawi, Computer Science student at Sacramento State focused on networking, systems, and security operations.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ibrahim Al-Jawi</a>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Ibrahim (Jawi) Al-Jawi</h1>
+    <p class="lede">Computer Science senior at Sacramento State (B.S., expected June 2027). I build and test networked systems in Java and I am working toward a career in network defense and security operations (blue team / SOC).</p>
+
+    <ul class="links">
+      <li><a href="https://github.com/cakey1">GitHub</a></li>
+      <li><a href="mailto:ibrahimaljawi26@gmail.com">Email</a></li>
+    </ul>
+
+    <h2 id="projects">Featured project</h2>
+
+    <article class="card">
+      <h3><a href="projects/link-state-router.html">Link-State Routing Control Plane</a></h3>
+      <div class="meta">Java 21 · Computer Networks · Fall 2026</div>
+      <ul class="tags">
+        <li>Dijkstra / link-state routing</li>
+        <li>Forwarding tables</li>
+        <li>Concurrency</li>
+        <li>Atomic snapshot publishing</li>
+        <li>TCP + JSON wire protocol</li>
+      </ul>
+      <p>A routing controller that receives topology events (initial network, link down, link up) over TCP, recomputes shortest paths for every router, and publishes a complete set of forwarding tables that many clients can query at the same time. I implemented the event pipeline and the forwarding table builder on top of an instructor-provided server, graph, and solver.</p>
+      <p>The interesting part is consistency: a client must never see router A using the new topology while router B still uses the old one. In a 10 second stress test with 8 concurrent readers and a link flapping up and down, about 100,000 snapshots were checked and none were inconsistent.</p>
+      <p class="actions">
+        <a href="projects/link-state-router.html">Read the case study</a>
+        <a href="https://github.com/cakey1/link-state-router">View the code on GitHub</a>
+      </p>
+    </article>
+
+    <h2 id="about">About me</h2>
+    <p>I am finishing my B.S. in Computer Science at Sacramento State. My coursework includes computer networks, and the networking projects are where I have done my most careful engineering work: reading a protocol contract, building to it, and then writing tests that try to break it.</p>
+    <p>I am most interested in how traffic moves through a network and how to detect when something is wrong, which is why I am aiming for blue team and SOC analyst roles. I am originally from San Francisco and based in the Sacramento area.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>The best way to reach me is email: <a href="mailto:ibrahimaljawi26@gmail.com">ibrahimaljawi26@gmail.com</a>. You can also find my code on <a href="https://github.com/cakey1">GitHub</a>.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">Ibrahim Al-Jawi · Built with plain HTML and CSS, hosted on GitHub Pages.</div>
+  </footer>
+</body>
+</html>
